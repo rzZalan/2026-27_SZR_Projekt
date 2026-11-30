@@ -8,14 +8,16 @@
   font-family: "BBH Bartle", sans-serif;
   font-weight: 400;
   font-style: normal;
-.card {
+}
+
+  /* .card {
   max-width: 320px;
   border: 1px solid #e5e5e5;
   border-radius: 6px;
   overflow: hidden;
   font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
   background-color: #fff;
-}
+} */
 
 .card-img-top {
   width: 100%;
