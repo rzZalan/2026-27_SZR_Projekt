@@ -30,7 +30,7 @@
                     alt=""></button>
         </form>
     </nav>
-
+    <!-- Align the searchbar to the center or the right in mobile view -->
 
     <header>
         <img src="./img/Banner_Main.png" alt="Banner_Main" class="img-fluid">
@@ -39,70 +39,108 @@
     </header>
 
     <div class="container Carousel_container">
-        <div class="Carousel_index">
-            <div id="carouselExampleFade" class="carousel carousel-fade">
+        <div class="Carousel_index shadow-lg">
+            <div id="carouselExampleFade" class="carousel carousel-fade" data-bs-autoplay="true">
                 <div class="carousel-inner">
-                    <div class="carousel-item active">
+                    <div class="carousel-item active" data-bs-interval="4000">
                         <img src="img/Placeholder.webp" class="d-block w-100 img-fluid rounded-5" alt="...">
                     </div>
-                    <div class="carousel-item">
-                        <img src="img/Placeholder.webp" class="d-block w-100 img-fluid rounded-5" alt="...">
-                    </div>
-                    <div class="carousel-item">
+                    <div class="carousel-item" data-bs-interval="4000">
                         <img src="img/Placeholder.webp" class="d-block w-100 img-fluid rounded-5" alt="...">
                     </div>
                 </div>
-                <div>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade"
-                        data-bs-slide="prev">
-                        <span class="carousel-icon-prev" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade"
-                        data-bs-slide="next">
-                        <span class="carousel-icon-next" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+                <div class="carousel-overlay-controls">
+                    <div class="pb-5 ps-5">
+                        <button class="btn-icon btn-sm" type="button" data-bs-theme="light"
+                            data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-theme="light"
+                            data-bs-target="#carouselExampleFade" data-bs-slide="next">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                    <!-- <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                    </div> -->
                 </div>
             </div>
         </div>
-        <div class="Carousel_index Carousel_2">
-            <div id="carouselExampleFade" class="carousel carousel-fade">
+        <div class="Carousel_index shadow-lg">
+            <div id="carouselExampleFade" class="carousel carousel-fade" data-bs-autoplay="true">
                 <div class="carousel-inner">
-                    <div class="carousel-item active">
+                    <div class="carousel-item active" data-bs-interval="4000">
                         <img src="img/Placeholder.webp" class="d-block w-100 img-fluid rounded-5" alt="...">
                     </div>
-                    <div class="carousel-item">
-                        <img src="img/Placeholder.webp" class="d-block w-100 img-fluid rounded-5" alt="...">
-                    </div>
-                    <div class="carousel-item">
+                    <div class="carousel-item" data-bs-interval="4000">
                         <img src="img/Placeholder.webp" class="d-block w-100 img-fluid rounded-5" alt="...">
                     </div>
                 </div>
-                <div>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade"
-                        data-bs-slide="prev">
-                        <span class="carousel-icon-prev" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselExampleFade"
-                        data-bs-slide="next">
-                        <span class="carousel-icon-next" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+                <div class="carousel-overlay-controls">
+                    <div class="pb-5 ps-5">
+                        <button class="btn-icon btn-sm" type="button" data-bs-theme="light"
+                            data-bs-target="#carouselExampleFade" data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-theme="light"
+                            data-bs-target="#carouselExampleFade" data-bs-slide="next">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                    </div>
+                    <!-- <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"
+                            aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                            aria-label="Slide 2"></button>
+                    </div> -->
                 </div>
             </div>
         </div>
     </div>
-
+    <!-- <div id="carouselPeek" class="carousel slide" data-bs-ends="stop"
+        style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1rem;">
+        <div class="d-flex justify-content-between align-items-center">
+            <h5 class="mb-0">Peek the neighbors</h5>
+            <div>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="prev"
+                    style="--bs-carousel-control-icon-width: 1rem;">
+                    <span class="carousel-icon-prev" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="next"
+                    style="--bs-carousel-control-icon-width: 1rem;">
+                    <span class="carousel-icon-next" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+            <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+            <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+            <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+            <div class="carousel-item"><img src="..." class="d-block w-100 rounded-5" alt="..."></div>
+        </div>
+    </div> -->
 
 
 
     <hr>
     <footer>
-        <p class="pt-5">footer</p>
+        <p>
+            <img src="img/globe.svg" width="15" height="10" class="d-inline-block img-fluid"> Magyarország
+        </p>
+        <p>
+            <img src="img/copyright.svg" width="15" height="10" class="d-inline-block img-fluid"> 2026 Sports Shop, Inc. All rights reserved.
+        </p>
     </footer>
-
     <script type="module"
         src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
