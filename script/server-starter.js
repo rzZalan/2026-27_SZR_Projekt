@@ -1,4 +1,4 @@
-const http = nodeRequire = require("node:http"); 
+const http = nodeRequire = require("node:http");
 const httpModule = require("node:http");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -20,6 +20,29 @@ const server = httpModule.createServer((request, response) => {
   const url = new URL(request.url, "http://localhost:3000");
 
 
+  const staticFiles = {
+    "/style.css": { file: "style.css", contentType: "text/css; charset=utf-8" },
+    "/script.js": { file: "script.js", contentType: "text/javascript; charset=utf-8" },
+    ""
+  };
+  const staticFile = staticFiles[request.url];
+  if (request.method === "GET" && staticFile) {
+    fs.readFile(path.join(__dirname, staticFile.file), (error, content) => {
+      if (error) {
+        response.writeHead(500, { "Content-Type": "text/plain; charset=utf-8" });
+        response.end("A felület fájljai most nem érhetők el.");
+        return;
+      }
+
+      response.writeHead(200, { "Content-Type": staticFile.contentType });
+      response.end(content);
+    });
+    return;
+  }
+
+
+
+
   if (request.method === "GET" && url.pathname === "/") {
     fs.readFile(path.join(__dirname, "../index.html"), (error, html) => {
       if (error) {
@@ -33,8 +56,8 @@ const server = httpModule.createServer((request, response) => {
     return;
   }
 
- 
-  if (request.method === "GET" && url.pathname === "/male") {
+
+  if (request.method === "GET" && url.pathname === "/male.html") {
     fs.readFile(path.join(__dirname, "../male.html"), (error, male) => {
       if (error) {
         response.writeHead(500, { "Content-Type": "text/plain; charset=utf-8" });
@@ -47,7 +70,7 @@ const server = httpModule.createServer((request, response) => {
     return;
   }
 
- 
+
   if (request.method === "GET" && url.pathname === "/css/style.css") {
     fs.readFile(path.join(__dirname, "../css/style.css"), (error, css) => {
       if (error) {
