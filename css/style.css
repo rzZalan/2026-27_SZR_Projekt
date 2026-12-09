@@ -24,6 +24,11 @@ nav img{
   background-repeat: n;
 }
 
+
+.NavbarItems{
+  padding-left: 300px;
+}
+
 .card-body {
   padding: 16px;
 }
@@ -81,7 +86,6 @@ footer{
   left: 0;
 }
 
-
 hr{
   width: 90%;
   margin: auto;
@@ -90,9 +94,16 @@ hr{
   height: 1px;
 }
 
+.hrMarginTop{
+  margin-top: 200px;
+}
+
+.hrMarginBottom{
+  margin-bottom: 50px;
+}
+
 a{
   text-decoration: none;
-  color: white;
 }
 
 
