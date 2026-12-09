@@ -73,9 +73,9 @@ footer{
   left: 0;
 }
 
-footer p{
+/* footer p{
   font-weight: ;
-}
+} */
 
 hr{
   width: 90%;
@@ -85,4 +85,7 @@ hr{
   height: 1px;
 }
 
-
+a{
+  text-decoration: none;
+  color: white;
+}
