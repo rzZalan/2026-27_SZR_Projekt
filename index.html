@@ -23,11 +23,17 @@
                 <img src="img/icon_Main.svg" alt="Bootstrap" width="60" height="30" class="d-inline-block img-fluid">
             </a>
             <div class="NavbarItems m-auto d-flex gap-10">
-                <a href="male.html"><h3>Male</h3></a>
-                <a href="female.html"><h3>Female</h3></a>
-                <a href="accessory.html"><h3>Accessories</h3></a>
+                <a href="male.html">
+                    <h4 class="bbh-bartle-regular">Male</h4>
+                </a>
+                <a href="female.html">
+                    <h4 class="bbh-bartle-regular">Female</h4>
+                </a>
+                <a href="accessory.html">
+                    <h4 class="bbh-bartle-regular">Accessories</h4>
+                </a>
             </div>
-            
+
         </div>
 
         <form class="d-flex" role="search">
@@ -36,7 +42,7 @@
                     alt=""></button>
         </form>
     </nav>
-    
+
     <header>
         <img src="./img/Banner_Main.png" alt="Banner_Main" class="img-fluid">
         <p class="bbh-bartle-regular pb-5">Sportswear & Accessories</p>
@@ -118,30 +124,36 @@
         <div id="carouselPeek" class="carousel slide" data-bs-ends="stop"
             style="--bs-carousel-items-peek: 3rem; --bs-carousel-items-gap: 1rem;">
             <div class="d-flex justify-content-between align-items-center">
-                <h5 class="mb-0">Peek the neighbors</h5>
-                <div>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="prev"
-                        style="--bs-carousel-control-icon-width: 1rem;">
-                        <span class="carousel-icon-prev" aria-hidden="true"></span>
-                        <span class="visually-hidden">Previous</span>
-                    </button>
-                    <button class="btn-icon btn-sm" type="button" data-bs-target="#carouselPeek" data-bs-slide="next"
-                        style="--bs-carousel-control-icon-width: 1rem;">
-                        <span class="carousel-icon-next" aria-hidden="true"></span>
-                        <span class="visually-hidden">Next</span>
-                    </button>
+                <div class="carousel-overlay-controls">
+                    <div class="pb-5 ps-5">
+                        <button class="btn-icon btn-sm" type="button" data-bs-theme="light"
+                            data-bs-target="#IndexCarouselRight" data-bs-slide="prev">
+                            <span class="carousel-icon-prev" aria-hidden="true"></span>
+                            <span class="visually-hidden">Previous</span>
+                        </button>
+                        <button class="btn-icon btn-sm" type="button" data-bs-theme="light"
+                            data-bs-target="#IndexCarouselRight" data-bs-slide="next">
+                            <span class="carousel-icon-next" aria-hidden="true"></span>
+                            <span class="visually-hidden">Next</span>
+                        </button>
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0"
+                                class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"
+                                aria-label="Slide 2"></button>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div class="carousel-inner">
-                <div class="carousel-item active"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5"
-                        alt="..."></div>
-                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5" alt="...">
+                <div class="carousel-item active"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5"></div>
+                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5">
                 </div>
-                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5" alt="...">
+                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5">
                 </div>
-                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5" alt="...">
+                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5">
                 </div>
-                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5" alt="...">
+                <div class="carousel-item"><img src="img/Placeholder.webp" class="d-block w-100 rounded-5">
                 </div>
             </div>
         </div>
